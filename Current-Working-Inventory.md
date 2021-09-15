@@ -1,0 +1,6 @@
+|    System   |   Network  |        IP       |       Notes      |
+| ----------- | ---------- | --------------- | ---------------- |
+|     IPMI    | CYBER.LOCAL| 192.168.3.36/24 | Physical Machine |
+|     ESXi    | CYBER.LOCAL| 192.168.3.21/24 |    Hypervisor    |
+|   480fw-11  | CYBER.LOCAL <br /> 480-WAN <br />  | 192.168.3.51/24 <br /> 10.0.17.2/24 <br /> | |
+| xubuntu-wan |   480-WAN  | 10.0.17.100/24  |                  |
