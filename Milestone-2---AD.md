@@ -4,3 +4,4 @@
 
 * Created, configured, and added VM to ESXi
 
+* Created snapshot without set administrative password
