@@ -5,7 +5,7 @@
 ## Documentation
 
 * [[Installing AD/DNS/DHCP]]
-* [[Project Testing]]
+* [[Project Testing - Week 2]]
 
 ## Resources
 
