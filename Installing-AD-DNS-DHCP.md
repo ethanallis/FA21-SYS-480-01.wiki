@@ -25,11 +25,12 @@ Added new domain basic, administrator and enterprise administrator users
 $password= ConvertTo-SecureString –AsPlainText -Force -String [password]
 New-ADUser -Name "[username | ethan]" -Enabled $true -AccountPassword $password
 Add-ADGroupMember -Identity "[user group | Domain Users]" -Member [username | ethan]
-wmic useraccount WHERE "Name='[username | ethan]'"setPasswordExpires=FALSE
 ```
 
-### DNS
+* DNS and its management tools is installed at the same time as ADDS
+
+* Added A and PTR records to forward and reverse lookup zones
 
 ```
-Install-windowsfeature -name DNS -IncludeManagementTools
+Add-DnsServerResourceRecordA -Name [client name | xubuntu-wan] -ZoneName [zone name | allis.local] -AllowUpdateAny -IPv4Address [network address | 10.0.17.100]
 ```
