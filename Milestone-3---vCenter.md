@@ -1,5 +1,11 @@
 ## 09/22/2021
 
-* Placeholder
+* Mounted VCSA virtual media onto xubuntu-wan
 
-* See [Current Working Inventory](https://github.com/ethanallis/FA21-SYS-480-01/wiki/Current-Working-Inventory) for details on machines
+* Ran installer for VCSA, followed GUI prompts
+
+* Configured networking for vcsa01
+  * See [Current Working Inventory](https://github.com/ethanallis/FA21-SYS-480-01/wiki/Current-Working-Inventory) for details on machines
+
+* Deployed vcsa01 on ESXi
+
