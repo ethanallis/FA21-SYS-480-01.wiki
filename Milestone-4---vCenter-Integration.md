@@ -8,3 +8,6 @@
 
 * Licensed vCenter and vSphere
 
+* Created a base centos7 image for rapid deployment
+
+## Placeholder
