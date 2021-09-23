@@ -2,7 +2,7 @@ On dc01
 
 ## Configuration
 
-### ADDS
+### ADDS & DNS
 
 * All configurations were done using powershell commands shown below
 
