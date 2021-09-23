@@ -1,3 +1,8 @@
 ## 09/23/2021
 
-* Placeholder
+* Configured AD as an SSO Provider
+
+* Restarted vCenter
+
+* Successfully logged in as ethan-adm Domain Admin
+
