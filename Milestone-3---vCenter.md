@@ -9,3 +9,14 @@
 
 * Deployed vcsa01 on ESXi
 
+* Finalized details and finished install process
+
+* Added and named new datacenter
+  * allis.local
+
+* Added a host to datacenter allis.local
+  * Configured relevant details for super11 and added it to the datacenter
+
+
+
+
