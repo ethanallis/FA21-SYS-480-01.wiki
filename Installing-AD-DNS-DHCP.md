@@ -24,7 +24,7 @@ Added new domain basic, administrator and enterprise administrator users
 ```
 New-ADUser -Name "[username | ethan]" -Enabled $true -AccountPassword [password]
 Add-ADGroupMember -Identity "[user group | Domain Users]" -Member [username | ethan]
-
+wmic useraccount WHERE "Name='[username | ethan]'"setPasswordExpires=FALSE
 ```
 
 ### DNS
