@@ -37,6 +37,5 @@ On xubuntu-wan
   * Hosts and Clusters > datacenter > Add Host
   * Configure relevant details for IPMI host and add to datacenter
 
-
-
+* Basic installation of a vcenter instance with all ESXi hosts is completed
 
