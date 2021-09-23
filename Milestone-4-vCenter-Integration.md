@@ -2,7 +2,7 @@
 
 ## Configuration
 
-* [[Placeholder2]
+* [[Placeholder2]]
 
 ## Documentation
 
