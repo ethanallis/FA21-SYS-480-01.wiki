@@ -6,6 +6,7 @@
 
 ## Documentation
 
+* [[Licensing vCenter]]
 * [[Active Directory as an SSO Provider]]
 * [[Project Testing - Week 4]]
 
