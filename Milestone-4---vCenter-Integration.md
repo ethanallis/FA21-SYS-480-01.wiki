@@ -6,3 +6,5 @@
 
 * Successfully logged in as ethan-adm Domain Admin
 
+* Licensed vCenter and vSphere
+
