@@ -17,6 +17,6 @@
 * Added a host to datacenter allis.local
   * Configured relevant details for super11 and added it to the datacenter
 
-
+* Completed testing and documentation 
 
 
