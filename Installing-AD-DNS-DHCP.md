@@ -2,4 +2,33 @@ On dc01
 
 ## Configuration
 
-* X
+### ADDS
+
+* All configurations were done using powershell commands shown below
+
+* Installed AD Domain Services with management tools
+
+```
+Install-windowsfeature -name AD-Domain-Services -IncludeManagementTools
+Get-Command -Module ADDSDeployment
+```
+
+* Installed forest and named domain
+
+```
+Install-ADDSForest
+```
+
+Added new domain basic, administrator and enterprise administrator users
+
+```
+New-ADUser -Name "[username | ethan]" -Enabled $true -AccountPassword [password]
+Add-ADGroupMember -Identity "[user group | Domain Users]" -Member [username | ethan]
+
+```
+
+### DNS
+
+```
+Install-windowsfeature -name DNS -IncludeManagementTools
+```
