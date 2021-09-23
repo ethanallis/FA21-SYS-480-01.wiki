@@ -1,3 +1,5 @@
+![](https://github.com/ethanallis/FA21-SYS-480-01/issues/1#issue-1004989774)
+
 ## Documentation
 
 * [[Installing & Configuring vCenter]]
