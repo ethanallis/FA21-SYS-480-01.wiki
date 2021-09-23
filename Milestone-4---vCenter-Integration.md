@@ -8,6 +8,6 @@
 
 * Licensed vCenter and vSphere
 
-* Created a base centos7 image for rapid deployment
+* Created and configured a base centos7 snapshot for rapid deployment
 
 ## Placeholder
