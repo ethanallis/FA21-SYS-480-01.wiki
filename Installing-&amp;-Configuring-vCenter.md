@@ -29,3 +29,14 @@ On xubuntu-wan
 
 ## Configuration
 
+* Create new datacenter
+  * Hosts and Clusters > [vCenter instance | vcsa01.allis.local] > New Datacenter
+  * Name and add datacenter
+
+* Add host to new datacenter
+  * Hosts and Clusters > datacenter > Add Host
+  * Configure relevant details for IPMI host and add to datacenter
+
+
+
+
