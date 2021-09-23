@@ -1,7 +1,3 @@
-## Configurations
-
-* [[vcsa01]]
-
 ## Documentation
 
 * [[Installing & Configuring vCenter]]
