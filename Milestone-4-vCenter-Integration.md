@@ -6,7 +6,7 @@
 
 ## Documentation
 
-* [[Placeholder]]
+* [[Active Directory as an SSO Provider]]
 * [[Project Testing - Week 4]]
 
 ## Resources
