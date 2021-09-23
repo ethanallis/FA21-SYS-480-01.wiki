@@ -80,6 +80,6 @@ Set-DHCPServerv4OptionValue -ScopeID [network | 10.0.17.0] -DnsDomain [domain na
 * Added server to domain controller and restarted server
 
 ```
-Add-DhcpServerInDC -DnsName [domain name | allis.local] -IpAddress [dns server address | 10.0.17.4]
+Add-DhcpServerInDC -DnsName [domain name | allis.local] -IPAddress [dns server address | 10.0.17.4]
 Restart-service dhcpserver
 ```
