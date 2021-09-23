@@ -1,6 +1,6 @@
 ## Configurations
 
-* vcsa01
+* [[vcsa01]]
 
 ## Documentation
 
