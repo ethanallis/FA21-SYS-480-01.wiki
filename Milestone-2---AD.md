@@ -33,3 +33,5 @@
 * Connfigured DHCP scope and added to DC
 
 * Reconfigured all machines to use new DHCP server
+
+* Completed testing and documentation
