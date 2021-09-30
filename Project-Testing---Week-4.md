@@ -1,6 +1,6 @@
 Project testing was successfully achieved using means shown in the video linked below:
 
-* Click Placeholder to be taken to a video demonstration hosted on google drive
+* Click [here](https://drive.google.com/file/d/1sQYW68x7Onw4hwehqN--Ww0vfRd1lpth/view?usp=sharing) to be taken to a video demonstration hosted on google drive
 
 ## Reflections
 
