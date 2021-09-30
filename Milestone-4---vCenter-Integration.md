@@ -10,4 +10,12 @@
 
 * Created and configured a base centos7 snapshot for rapid deployment
 
-## Placeholder
+## 09/29/2021
+
+* Downloaded PowerShell & PowerCLI on xubuntu-wan
+
+* Used PowerCLI to create a script that can deploy a linked clone from existing snapshots
+
+* Completed testing
+
+* Completed documentation
