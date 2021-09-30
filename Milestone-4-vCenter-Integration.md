@@ -6,6 +6,7 @@
 
 ## Documentation
 
+* [[Installing & Using PowerCLI]]
 * [[Licensing vCenter]]
 * [[Active Directory as an SSO Provider]]
 * [[Project Testing - Week 4]]
