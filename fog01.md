@@ -35,8 +35,13 @@ mkfs.ext4 /dev/sdb1
   * Add the following line:
 
 ```
-/images ext4    defauls        0 0
+/dev/sdb1    /images ext4    defauls        0 0
 ```
 
+* Finalized mounting with:
+
+```
+mount -a
+```
 
 ## FOG
