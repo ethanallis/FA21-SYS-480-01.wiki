@@ -44,4 +44,12 @@ mkfs.ext4 /dev/sdb1
 mount -a
 ```
 
+Installed git
+
+```
+sudo yum install git -y
+```
+
 ## FOG
+
+For configuration details on FOG see the [FOG](https://github.com/ethanallis/FA21-SYS-480-01/wiki/FOG) standalone documentation
