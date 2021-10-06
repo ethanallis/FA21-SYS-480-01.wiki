@@ -6,7 +6,7 @@
 nmtui
 ```
 
- See [Current Working Inventory](https://github.com/ethanallis/FA21-SEC-440-01/wiki/Current-Working-Inventory) for additional network details
+ See [Current Working Inventory](https://github.com/ethanallis/FA21-SYS-480-01/wiki/Current-Working-Inventory) for additional network details
 
 ## General Configurations
 
