@@ -2,7 +2,7 @@
 
 ## Configurations
 
-* [[Fog01]]
+* [[fog01]]
 
 ## Documentation
 
