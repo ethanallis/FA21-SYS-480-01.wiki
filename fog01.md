@@ -19,4 +19,24 @@ sudo passwd [user | ethan] [password]
 sudo gpasswd -a [user | ethan] wheel
 ```
 
+* Partitioned & wrote secondary device hard drive
+  * Select default values unless otherwise noted
+
+```
+fdisk -l
+fdisk /dev/sdb
+p
+w
+fdisk -l
+mkfs.ext4 /dev/sdb1
+```
+
+* Mounted sdb1 to images directory by editing fstab file
+  * Add the following line:
+
+```
+/images ext4    defauls        0 0
+```
+
+
 ## FOG
