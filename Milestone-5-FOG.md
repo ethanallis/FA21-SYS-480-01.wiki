@@ -1,5 +1,9 @@
 ![NetMap](https://user-images.githubusercontent.com/54921212/134453133-4588fbfe-2dfa-4c5c-aa9b-5db8f4247667.jpg)
 
+## Configurations
+
+* [[Fog01]]
+
 ## Documentation
 
 * [[FOG]]
