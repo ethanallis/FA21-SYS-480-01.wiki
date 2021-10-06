@@ -6,3 +6,4 @@
 | xubuntu-wan |   480-WAN  | 10.0.17.100/24  |                  |
 |     dc01    |   480-WAN  |  10.0.17.4/24   |    AD/DNS/DHCP   |
 |    vcsa01   |   480-WAN  |  10.0.17.3/24   |      vCenter     |
+|    fog01    |   480-WAN  |  10.0.17.5/24   |        FOG       |
