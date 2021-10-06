@@ -44,7 +44,7 @@ mkfs.ext4 /dev/sdb1
 mount -a
 ```
 
-Installed git
+* Installed git
 
 ```
 sudo yum install git -y
