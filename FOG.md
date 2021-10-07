@@ -46,6 +46,7 @@ sudo chmod 775 /images/
   * Located in: Dashboard > Users > List All Users > fog > Change Password
 
 * Create DNS Scope Options relavant to options 066 & 067, seen below
+
 [foginstall02](https://user-images.githubusercontent.com/54921212/136302367-069c6b73-518c-490d-9fc1-bee377560e7c.png)
 
 
