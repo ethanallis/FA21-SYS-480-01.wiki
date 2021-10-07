@@ -49,4 +49,25 @@ sudo chmod 775 /images/
 
 ![foginstall02](https://user-images.githubusercontent.com/54921212/136302367-069c6b73-518c-490d-9fc1-bee377560e7c.png)
 
+* Create new image on FOG. Name and configure relevant settings
+  * Located in: Dashboard > Images > Create New Image
+  * For image type "Multiple Partition Image - Single Disk (Not Resizable) - (2)" works
 
+* Capture host using the steps below
+  * Force BIOS of selected VM on boot
+  * Configure network boot
+  * Select "Quick Registration and Inventory"
+  * Power off VM before hard drive boot
+ 
+* Capture image using the steps below
+  * Navigate to: Host Management > List All Hosts
+  * Select desired host and click orange "Capture" button
+  * Choose relevant image
+  * Update profile
+  * Activate task in: Tasks > List All Hosts
+  * Select desired host and click orange "Capture" button
+  * Boot selected VM again
+  * 
+
+
+  
