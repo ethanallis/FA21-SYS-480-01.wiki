@@ -42,4 +42,8 @@ sudo chmod 775 /images/
 
 ## Configurations
 
-*
+* Changed FOG password
+  * Located in: Dashboard > Users > List All Users > fog > Change Password
+
+* Create DNS Scope Options relavant to the bottom two lines in the screenshot above
+
