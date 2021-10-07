@@ -20,7 +20,7 @@ See [Current Working Inventory](https://github.com/ethanallis/FA21-SYS-480-01/wi
 
 * Accessed web portal
 
-## 10/5/21
+## 10/6/21
 
 * Created new fog password
 
@@ -35,8 +35,6 @@ See [Current Working Inventory](https://github.com/ethanallis/FA21-SYS-480-01/wi
 * Captured image on FOG
 
 * Deployed image from FOG
-
-## 10/6/21
 
 * Completed testing
 
