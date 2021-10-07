@@ -67,7 +67,14 @@ sudo chmod 775 /images/
   * Activate task in: Tasks > List All Hosts
   * Select desired host and click orange "Capture" button
   * Boot selected VM again
-  * 
+  * Capture will automatically take place
+
+* Deploy VM using FOG
+  * Create a VM, but without ISO media
+  * Boot from network
+  * Select "Deploy Image" from FOG menu
+  * Select relevant image
+  * FOG will automatically upload the image to your VM
 
 
   
