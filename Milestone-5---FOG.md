@@ -22,7 +22,17 @@ See [Current Working Inventory](https://github.com/ethanallis/FA21-SYS-480-01/wi
 
 ## 10/5/21
 
+* Created new fog password
 
+* Changed DNS options according to FOG specifications
+
+* Created BASE VMs for all current working inventory
+
+* Wrote full cone deploy script that can be found [here](https://github.com/ethanallis/FA21-SYS-480-01/tree/main/CloneDeployScript)
+
+* Captured host on FOG
+
+* Captured image on FOG
 
 ## 10/6/21
 
