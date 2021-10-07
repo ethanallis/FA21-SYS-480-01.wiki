@@ -23,4 +23,23 @@ getenforce
 
 ![FOGinstall01](https://user-images.githubusercontent.com/54921212/136298847-fa2ffdbe-c0a1-481c-b6a6-e4a8dd4a44d5.png)
 
+* Allow key services through local firewall:
+  * dhcpv6-client, ftp, https, mountd, mysql, nfs, proxy-dhcp, rpc-bind, ssh, tftp
+
+```
+sudo firewall-cmd --add-service=[service | ftp] --permanent
+sudo firewall-cmd --list-all
+```
+
+* Allow fogproject group write permission to /images directory
+
+```
+sudo chgrp fogproject /images/
+sudo chmod 775 /images/
+```
+
+* Finalize and complete FOG installation
+
 ## Configurations
+
+*
