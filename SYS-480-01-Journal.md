@@ -3,3 +3,4 @@
 * [[Milestone 3 - vCenter]]
 * [[Milestone 4 - vCenter Integration]]
 * [[Milestone 5 - FOG]]
+* [[Milestone 6 - PowerCLI and 480-utils]]
