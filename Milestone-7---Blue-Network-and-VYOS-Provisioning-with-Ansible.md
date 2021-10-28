@@ -6,7 +6,7 @@
 
 ## 09/27/2021
 
-* Created a new VYOS base image that includes DHCP
+* Created a new VYOS base image that includes DHCP and SSH
 
 * Implemented functions starting VMs
 
