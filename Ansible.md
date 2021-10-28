@@ -55,7 +55,7 @@ sudo ansible vyos -m ping -i inventories/vyos01.txt --user vyos --ask-pass
 sudo nano vyos-config.yml
 ```
 
-![https://user-images.githubusercontent.com/54921212/139193567-230fb53f-4ca6-4f82-a252-be34d0c56756.jpg](vyos config 2)
+![ansible vyos config 2](https://user-images.githubusercontent.com/54921212/139193567-230fb53f-4ca6-4f82-a252-be34d0c56756.jpg)
 
 * The following altered VYOS configuration file was used in combination with the playbook to change blue-fw11 to our specifications
 
