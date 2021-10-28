@@ -47,13 +47,19 @@ sudo nano vyos1.txt
 sudo ansible vyos -m ping -i inventories/vyos01.txt --user vyos --ask-pass
 ```
 
-## Deploying VYOS
+## VYOS playbook
 
 * Create the file [anything.yml | vyos-config.yml] in the ansbile directory and edit the file so it is similar to the screenshot below:
 
 ```
 sudo nano vyos-config.yml
 ```
+
+![https://user-images.githubusercontent.com/54921212/139193567-230fb53f-4ca6-4f82-a252-be34d0c56756.jpg](vyos config 2)
+
+* The following altered VYOS configuration file was used in combination with the playbook to change blue-fw11 to our specifications
+
+* That configuration file can be found [here](https://github.com/gmcyber/480share/blob/master/config.boot.j2)
 
 
 
