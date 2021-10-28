@@ -26,7 +26,7 @@ sudo nano ansible.cfg
 host_key_checking=false
 ```
 
-* Make an [any host name | inventories] directory
+* Make an [anything | inventories] directory
 
 ```
 mkdir [any host name | inventories]
