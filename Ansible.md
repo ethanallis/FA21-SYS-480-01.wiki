@@ -47,4 +47,14 @@ sudo nano vyos1.txt
 sudo ansible vyos -m ping -i blue-fw11/vyos1.txt --user vyos --ask-pass
 ```
 
+## Deploying VYOS
+
+* Create the file [anything.yml | vyos-config.yml] in the ansbile directory and edit the file so it is similar to the screenshot below:
+
+```
+sudo nano vyos1.txt
+```
+
+
+
 
