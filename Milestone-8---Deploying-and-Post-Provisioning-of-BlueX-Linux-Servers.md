@@ -12,4 +12,4 @@
 
 ## XX/XX/2021
 
-* X
+* Finalized changes to allis-480-utils script and pushed to GitHub found [here](https://github.com/ethanallis/FA21-SYS-480-01/tree/main/allis-480-utils)
