@@ -22,7 +22,13 @@
 
 * Re-wrote menu to reflect new functions
 
-* X
+* Installed Ansible
+
+* Created VYOS inventory file for Ansible
+
+* Created Ansible playbook to reconfigure blue-fw11
+
+* Used altered configuration file found [here](https://github.com/gmcyber/480share/blob/master/config.boot.j2) in combination with the playbook to change the machine
 
 ## 09/28/2021
 
