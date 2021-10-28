@@ -2,7 +2,7 @@
 
 ## Documentation
 
-* [[Placeholder]]
+* [[(Re)Configuring Firewalls]]
 * [[Project Testing - Milestone 8]]
 
 ## Resources
