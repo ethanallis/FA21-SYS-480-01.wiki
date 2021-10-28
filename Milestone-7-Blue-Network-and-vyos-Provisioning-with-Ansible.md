@@ -1,7 +1,7 @@
 ## Documentation
 
 * [[Installing Ansible]]
-* [[Project Testing & Notes Milestone 6]]
+* [[Project Testing & Notes Milestone 7]]
 
 ## Resources
 
