@@ -39,7 +39,7 @@ mkdir [any host name | blue-fw11]
 ```
 sudo nano vyos1.txt
 ```
-[ansible vyos config](https://user-images.githubusercontent.com/54921212/139188804-83ba7f21-2c6f-4e9c-9e39-5be9e29a180f.jpg)
+![ansible vyos config](https://user-images.githubusercontent.com/54921212/139188804-83ba7f21-2c6f-4e9c-9e39-5be9e29a180f.jpg)
 
 * Ping [your chosen device | blue-fw11] with the following command:
 
