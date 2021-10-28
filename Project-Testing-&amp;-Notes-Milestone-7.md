@@ -12,4 +12,4 @@ One additional note, I did have to remove the hardware IDs from the VYOS network
 delete interfaces ethernet [network adapter | eth0] hw-id
 ```
 
-The updated script and additional resources developed for this milestone can be found [here](https://github.com/ethanallis/FA21-SYS-480-01/tree/main/allis-480-utils)
+* The updated script and additional resources developed for this milestone can be found [here](https://github.com/ethanallis/FA21-SYS-480-01/tree/main/allis-480-utils)
