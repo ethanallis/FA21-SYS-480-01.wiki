@@ -2,13 +2,13 @@ On xubuntu-wan
 
 ## Installation
 
-* Make an Ansible directory
+* Make an ansible directory
 
 ```
 mkdir ansible
 ```
 
-* Navigate to the Ansbile directory and install Ansible
+* Navigate to the ansbile directory and install Ansible
 
 ```
 sudo apt install ansible sshpass python3-paramiko
@@ -26,15 +26,15 @@ sudo nano ansible.cfg
 host_key_checking=false
 ```
 
-* Make a [any host name | blue-fw11] directory
+* Make an [any host name | inventories] directory
 
 ```
-mkdir [any host name | blue-fw11]
+mkdir [any host name | inventories]
 ```
 
-* Navigate to the [any host name | blue-fw11]
+* Navigate to the [any host name | inventories] directory
 
-* Create the file [anything.text | vyos1.txt] in the new directory and edit the file so it is similar to the screenshot below:
+* Create the file [anything.text | vyos01.txt] in the new directory and edit the file so it is similar to the screenshot below:
 
 ```
 sudo nano vyos1.txt
@@ -44,7 +44,7 @@ sudo nano vyos1.txt
 * Ping [your chosen device | blue-fw11] with the following command:
 
 ```
-sudo ansible vyos -m ping -i blue-fw11/vyos1.txt --user vyos --ask-pass
+sudo ansible vyos -m ping -i inventories/vyos01.txt --user vyos --ask-pass
 ```
 
 ## Deploying VYOS
@@ -52,8 +52,9 @@ sudo ansible vyos -m ping -i blue-fw11/vyos1.txt --user vyos --ask-pass
 * Create the file [anything.yml | vyos-config.yml] in the ansbile directory and edit the file so it is similar to the screenshot below:
 
 ```
-sudo nano vyos1.txt
+sudo nano vyos-config.yml
 ```
+
 
 
 
