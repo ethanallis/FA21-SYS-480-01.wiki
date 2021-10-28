@@ -30,6 +30,7 @@
 
 * Used altered configuration file found [here](https://github.com/gmcyber/480share/blob/master/config.boot.j2) in combination with the playbook to change the machine
 
+* Finalized changes to allis-480-utils script and pushed to GitHub found [here](https://github.com/ethanallis/FA21-SYS-480-01/tree/main/allis-480-utils)
 ## 09/28/2021
 
 * Completed testing
