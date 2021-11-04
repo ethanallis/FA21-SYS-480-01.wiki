@@ -33,10 +33,10 @@ sudo nano vyos2.yaml
 sudo nano vyos2.yaml
 ```
 
-![ansible vyos config 4](https://user-images.githubusercontent.com/54921212/140244905-d55c7177-c7ce-436f-b6e3-ee335a78aebd.jpg)
+![ansible vyos config 4](https://user-images.githubusercontent.com/54921212/140246649-08fd727b-a27d-4f3c-8753-8dcc08cbd04d.jpg)
 
 * To run the new ansible playbook issue the following command:
 
 ```
-ansible-playbook -i inventories/vyos --ask-pass vyos-blue.yml
+ansible-playbook -i inventories/vyos02.yaml --ask-pass vyos-blue.yml
 ```
