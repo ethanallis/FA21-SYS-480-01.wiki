@@ -23,7 +23,7 @@ On blue-fw11
 sudo nano vyos2.yaml
 ```
 
-SCREENSHOT
+![ansible vyos config 3](https://user-images.githubusercontent.com/54921212/140244895-459f29a6-27e9-4fcf-8b35-799bd69107d2.jpg)
 
 * Navigate to the ansible directory
 
@@ -33,4 +33,4 @@ SCREENSHOT
 sudo nano vyos2.yaml
 ```
 
-SCRENSHOT
+![ansible vyos config 4](https://user-images.githubusercontent.com/54921212/140244905-d55c7177-c7ce-436f-b6e3-ee335a78aebd.jpg)
