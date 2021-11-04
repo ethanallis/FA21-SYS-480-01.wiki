@@ -16,10 +16,26 @@
 
 ## 11/03/2021
 
-* Deployed 3 Centos 7 virtual machines using the allis-480-utils script
-
-* Deployed 2 Ubuntu 20.04 virtual machines using the allis-480-utils script
+* Deployed 3 Centos 7 virtual linked clones using the allis-480-utils script
 
 * Finalized changes to allis-480-utils script and pushed to GitHub found [here](https://github.com/ethanallis/FA21-SYS-480-01/tree/main/allis-480-utils)
 
-* Created 
+* Created linux host file
+
+* Created Centos playbook to deploy machine according to the deliverables
+
+* Used Centos playbook to make changes to 3 Centos machine successfully
+
+* Syspreped Ubuntu 20.04 Server base image
+
+* Troubleshooted sysprep issues
+
+* Deployed 2 Ubuntu 20.04 Server linked clones using the allis-480-utils script
+
+* Created Ansbile playbook to deploy machine according to the deliverables
+
+* Completed testing
+
+* Completed documentation
+
+* Ansible playbooks can be found [here](https://github.com/ethanallis/FA21-SYS-480-01/tree/main/allis-480-utils/ansible)
