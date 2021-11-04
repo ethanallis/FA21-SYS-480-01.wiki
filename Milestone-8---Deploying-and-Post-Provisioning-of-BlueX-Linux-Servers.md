@@ -21,3 +21,5 @@
 * Deployed 2 Ubuntu 20.04 virtual machines using the allis-480-utils script
 
 * Finalized changes to allis-480-utils script and pushed to GitHub found [here](https://github.com/ethanallis/FA21-SYS-480-01/tree/main/allis-480-utils)
+
+* Created 
