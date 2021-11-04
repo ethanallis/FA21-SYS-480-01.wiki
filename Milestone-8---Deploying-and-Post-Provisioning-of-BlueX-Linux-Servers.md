@@ -6,10 +6,16 @@
 
 * Reconfigured 480-fw11 to have a static route to blue-fw11
 
-* Added a new vyos02.yaml file LINK!!! to the inventories directory
+* Added a new [vyos02.yaml](https://github.com/ethanallis/FA21-SYS-480-01/blob/main/allis-480-utils/ansible/inventories/vyos02.yaml) file to the inventories directory
 
-* Added an altered preexisting VYOS ansible playbook LINK!!! to the ansible directory
+* Added a new [vyos-blue.yml](https://github.com/ethanallis/FA21-SYS-480-01/blob/main/allis-480-utils/ansible/inventories/vyos02.yaml) file to the ansible directory
 
-## XX/XX/2021
+## 11/01/2021
+
+* Finished code on the vyos-blue.yml file, tested functionality
+
+## 11/03/2021
+
+* X
 
 * Finalized changes to allis-480-utils script and pushed to GitHub found [here](https://github.com/ethanallis/FA21-SYS-480-01/tree/main/allis-480-utils)
