@@ -7,3 +7,4 @@
 * [[Milestone 7 Blue Network and VYOS Provisioning with Ansible]]
 * [[Milestone 8 Deploying and Post Provisioning of BlueX Linux Servers]]
 * [[Milestone 9 Automating a Complex Linux Service]]
+* [[Milestone 10 BLUEX.LOCAL]]
