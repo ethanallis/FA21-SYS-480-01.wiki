@@ -13,5 +13,5 @@
 |   centos-1  | blue11-LAN |  10.0.5.10/24   | Complex Linux Service |
 |   centos-2  | blue11-LAN |  10.0.5.11/24   | Complex Linux Service |
 |   centos-3  | blue11-LAN |  10.0.5.12/24   | Complex Linux Service |
-|   ubuntu-1  | blue11-LAN |  10.0.5.12/24   |                  |
-|   ubuntu-2  | blue11-LAN |  10.0.5.12/24   |                  |
+|   ubuntu-1  | blue11-LAN |  10.0.5.13/24   |                  |
+|   ubuntu-2  | blue11-LAN |  10.0.5.14/24   |                  |
