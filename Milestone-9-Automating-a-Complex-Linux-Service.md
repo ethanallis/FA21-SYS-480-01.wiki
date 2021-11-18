@@ -1,6 +1,5 @@
 ## Documentation
 
-* [[Placeholder Documentation]]
 * [[Project Testing - Milestone 9]]
 
 ## Resources
