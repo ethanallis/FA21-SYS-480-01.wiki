@@ -31,4 +31,8 @@
 
 * Completed majority of testing
 
+* Updated Ansible Playbook
+
+* Completed testing
+
 * Completed documentation
