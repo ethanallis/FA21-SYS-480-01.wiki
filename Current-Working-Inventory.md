@@ -8,7 +8,7 @@
 |    vcsa01   |   480-WAN  |  10.0.17.3/24   |      vCenter     |
 |    fog01    |   480-WAN  |  10.0.17.5/24   |        FOG       |
 |  blue-fw11  | W80-WAN <br /> blue11-LAN <br /> | 10.0.17.200/24 <br /> 10.0.5.2/24 <br /> | |
-|   dc-blue1  | blue11-LAN |   10.0.5.5/24   |    AD/DNS/DHCP   |
+|   dc-blue11  | blue11-LAN |   10.0.5.5/24   |    AD/DNS/DHCP   |
 |     fs01    | blue11-LAN |   10.0.5.6/24   |    File Server   |
 |   centos-1  | blue11-LAN |  10.0.5.10/24   | Complex Linux Service |
 |   centos-2  | blue11-LAN |  10.0.5.11/24   | Complex Linux Service |
