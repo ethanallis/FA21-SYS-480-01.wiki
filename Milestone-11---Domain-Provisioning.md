@@ -7,7 +7,7 @@
 * Deployed Windows Server Core fs01 as linked clone
 * Started sysprep of Windows 10 Pro machines
 
-## 12/16/2021
+## 12/15/2021
 
 * Completed sysprep of Windows 10 Pro machines
 * Assigned dhcp reservation via playbook to fs01
