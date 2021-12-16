@@ -15,3 +15,5 @@
 |   centos-3  | blue11-LAN |  10.0.5.12/24   | Complex Linux Service |
 |   ubuntu-1  | blue11-LAN |  10.0.5.13/24   |                  |
 |   ubuntu-2  | blue11-LAN |  10.0.5.14/24   |                  |
+|     wks1    | blue11-LAN |  DHCP | | Currently: 10.0.5.89/24  |
+|     wks1    | blue11-LAN |  DHCP | | Currently: 10.0.5.90/24  |
