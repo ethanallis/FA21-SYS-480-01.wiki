@@ -4,7 +4,7 @@
 
 ## 11/27/2021
 
-* Deployed Windows Server Core as fs01 as a linked clone
+* Deployed Windows Server Core as fs01 as linked clone
 * Started sysprep of Windows 10 Pro machines
 
 ## 12/16/2021
