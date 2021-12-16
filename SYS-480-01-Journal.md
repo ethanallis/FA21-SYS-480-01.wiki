@@ -9,3 +9,4 @@
 * [[Milestone 9 - Automating a Complex Linux Service]]
 * [[Milestone 10 - BLUEX.LOCAL]]
 * [[Milestone 11 - Domain Provisioning]]
+* [[Milestone 12 - User and Group Provisioning]]
