@@ -11,7 +11,7 @@
 
 * Completed sysprep of Windows 10 Pro machines
 * Assigned dhcp reservation via playbook to fs01
-* Adjusted[windows-networking playbook](https://github.com/ethanallis/FA21-SYS-480-01/blob/main/allis-480-utils/ansible/windows-networking.yml) for fs01
+* Adjusted [windows-networking playbook](https://github.com/ethanallis/FA21-SYS-480-01/blob/main/allis-480-utils/ansible/windows-networking.yml) for fs01
 * Tested windows-networking playbook functionality
 * Deployed 2 Windows 10 Pro machines wks1 and wks2 as linked clones
 * Created [domain-joiner playbook](https://github.com/ethanallis/FA21-SYS-480-01/blob/main/allis-480-utils/ansible/domain-joiner.yml) to join fs01 and wks1/2 to the blue11.local domain
